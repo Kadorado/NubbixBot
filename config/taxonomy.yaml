@@ -1,0 +1,54 @@
+# Taxonomía de Nubbix: fuente única de verdad para
+#   1) las categorías y acciones que se inyectan en los prompts ({{categories}}, {{actions}}),
+#   2) la guía de etiquetado del dataset de evaluación (evals/dataset.jsonl),
+#   3) la validación de la salida (category y actions deben salir de acá).
+# Si cambia una definición, cambia para todos a la vez (no hay copias que se desincronicen).
+
+categories:
+  billing: >-
+    Relación de cobro entre Nubbix y su cliente: cargos de la suscripción, cobros duplicados,
+    facturas de Nubbix (no llegan, datos incorrectos), reembolsos, medio de pago, deuda,
+    cambio de plan de un cliente actual.
+  technical: >-
+    Algo del producto no funciona como debería: errores (p.ej. 500), caídas, lentitud,
+    pantallas que no cargan, bugs, datos que no se sincronizan, integraciones con terceros
+    (Mercado Pago, AFIP/SII/DIAN, e-commerce). Incluye los pagos de los clientes de la pyme
+    procesados por una integración: eso es technical, no billing.
+  account: >-
+    Gestión de la cuenta y el acceso: alta/baja de usuarios, permisos y roles, inicio de sesión,
+    contraseña, 2FA, cambio de email del administrador o datos del titular, baja/cancelación
+    de la cuenta.
+  other: >-
+    Todo lo demás: consultas comerciales o de preventa, planes para nuevas necesidades,
+    descuentos y promociones, alcance funcional del producto, feedback y sugerencias, consultas
+    fuera del alcance de Nubbix, saludos sin consulta concreta.
+
+# Catálogo cerrado de acciones para el agente humano. Códigos estables (snake_case, inglés)
+# para que otro sistema pueda consumirlos sin interpretar texto libre.
+actions:
+  billing:
+    review_billing_history: Revisar el historial de cobros y pagos del cliente.
+    request_refund_review: Abrir una solicitud de revisión de reembolso (no implica aprobarlo).
+    resend_invoice: Reenviar o regenerar la factura solicitada.
+    update_payment_method: Guiar la actualización del medio de pago.
+    escalate_to_billing: Escalar al equipo de facturación.
+  technical:
+    check_service_status: Verificar el estado de la plataforma e incidentes activos.
+    collect_error_details: Pedir capturas, hora, navegador y pasos para reproducir el problema.
+    check_integration_status: Revisar estado y logs de la integración afectada.
+    provide_troubleshooting_steps: Enviar pasos de diagnóstico conocidos.
+    escalate_to_engineering: Escalar a ingeniería (soporte nivel 2).
+  account:
+    verify_account_ownership: Verificar la identidad del titular antes de un cambio sensible.
+    manage_users_and_permissions: Guiar el alta/baja de usuarios y la asignación de permisos.
+    update_account_details: Cambiar el email del administrador u otros datos del titular.
+    send_password_reset: Enviar el enlace de restablecimiento de contraseña.
+    process_cancellation_request: Gestionar la solicitud de baja de la cuenta.
+  other:
+    route_to_sales: Derivar al equipo comercial.
+    share_plans_information: Compartir información de planes, precios y funcionalidades.
+    log_product_feedback: Registrar la sugerencia o el feedback del cliente.
+  common:
+    request_more_information: Pedir más detalle cuando la consulta es ambigua o incompleta.
+    escalate_to_human: Derivar a un agente humano sin respuesta automática.
+    flag_security_review: Marcar la consulta como posible uso malicioso para revisión.

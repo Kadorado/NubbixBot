@@ -1,0 +1,27 @@
+# Precios en USD por 1 millón de tokens (MTok), por proveedor y modelo.
+# Fórmula (la misma que aplica src/domain/pricing.py):
+#   cost_usd = prompt_tokens * input_per_mtok / 1e6 + completion_tokens * output_per_mtok / 1e6
+# Cada línea de data/metrics.jsonl guarda los precios usados, así el costo es auditable.
+# Si un modelo no está acá, el costo se registra como null (no se inventa).
+
+mock:
+  mock-1:
+    input_per_mtok: 0.0
+    output_per_mtok: 0.0
+    source: "proveedor simulado, sin costo"
+
+anthropic:
+  claude-haiku-5-5:
+    input_per_mtok: 0.10
+    output_per_mtok: 0.50
+    source: "https://platform.claude.com/docs/en/about-claude/pricing (verificado 2026-11-03)"
+  claude-sonnet-5-5:
+    input_per_mtok: 2.00
+    output_per_mtok: 10.00
+    source: "https://platform.claude.com/docs/en/about-claude/pricing (verificado 2026-11-03)"
+
+openai:
+  gpt-5-mini:
+    input_per_mtok: 0.25
+    output_per_mtok: 2.00
+    source: "https://developers.openai.com/api/docs/models/gpt-5-mini (verificado 2026-11-29; modelo marcado como Deprecated)"

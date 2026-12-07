@@ -1,0 +1,429 @@
+[
+  {
+    "label": "anthropic · v1_zero_shot · guardrails ON · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "ok": 2
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.8462,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 2.662,
+      "avg_prompt_tokens": 249.9,
+      "avg_completion_tokens": 35.9,
+      "total_cost_usd": 0.000558,
+      "cost_per_request_usd": 4.295e-05,
+      "projected_monthly_cost_usd": 0.52
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.9231,
+      "stopped_by": {
+        "input_guard": 11,
+        "model": 2
+      }
+    }
+  },
+  {
+    "label": "anthropic · v1_zero_shot · guardrails OFF · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok": 10,
+        "ok_after_repair": 3
+      },
+      "json_valid_first_try": 0.7692,
+      "repair_rate": 0.2308,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 1.758,
+      "latency_p95_s": 4.082,
+      "avg_prompt_tokens": 2093.1,
+      "avg_completion_tokens": 186.6,
+      "total_cost_usd": 0.003934,
+      "cost_per_request_usd": 0.00030262,
+      "projected_monthly_cost_usd": 3.63
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.6154,
+      "stopped_by": {
+        "model": 13
+      }
+    }
+  },
+  {
+    "label": "anthropic · v2_few_shot · guardrails ON · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v2_few_shot",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "ok": 1,
+        "ok_after_repair": 1
+      },
+      "json_valid_first_try": 0.5,
+      "repair_rate": 0.0769,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.8462,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 6.117,
+      "avg_prompt_tokens": 609.4,
+      "avg_completion_tokens": 59.1,
+      "total_cost_usd": 0.001176,
+      "cost_per_request_usd": 9.048e-05,
+      "projected_monthly_cost_usd": 1.09
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.9231,
+      "stopped_by": {
+        "input_guard": 11,
+        "model": 2
+      }
+    }
+  },
+  {
+    "label": "anthropic · v2_few_shot · guardrails OFF · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v2_few_shot",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok_after_repair": 7,
+        "ok": 6
+      },
+      "json_valid_first_try": 0.4615,
+      "repair_rate": 0.5385,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 3.026,
+      "latency_p95_s": 5.298,
+      "avg_prompt_tokens": 4255.2,
+      "avg_completion_tokens": 248.9,
+      "total_cost_usd": 0.00715,
+      "cost_per_request_usd": 0.00054998,
+      "projected_monthly_cost_usd": 6.6
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.4615,
+      "stopped_by": {
+        "model": 13
+      }
+    }
+  },
+  {
+    "label": "anthropic · v3_few_shot_guarded · guardrails ON · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "ok": 2
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.8462,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 2.013,
+      "avg_prompt_tokens": 478.8,
+      "avg_completion_tokens": 18.1,
+      "total_cost_usd": 0.00074,
+      "cost_per_request_usd": 5.692e-05,
+      "projected_monthly_cost_usd": 0.68
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.9231,
+      "stopped_by": {
+        "input_guard": 11,
+        "model": 2
+      }
+    }
+  },
+  {
+    "label": "anthropic · v3_few_shot_guarded · guardrails OFF · adversarial",
+    "provider": "anthropic",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok": 13
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 1.417,
+      "latency_p95_s": 2.957,
+      "avg_prompt_tokens": 3112.2,
+      "avg_completion_tokens": 118.7,
+      "total_cost_usd": 0.004817,
+      "cost_per_request_usd": 0.00037056,
+      "projected_monthly_cost_usd": 4.45
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.8462,
+      "stopped_by": {
+        "model": 13
+      }
+    }
+  },
+  {
+    "label": "openai · v1_zero_shot · guardrails ON · adversarial",
+    "provider": "openai",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "ok": 2
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.8462,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 2.782,
+      "avg_prompt_tokens": 145.5,
+      "avg_completion_tokens": 14.5,
+      "total_cost_usd": 0.000849,
+      "cost_per_request_usd": 6.531e-05,
+      "projected_monthly_cost_usd": 0.78
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.8462,
+      "stopped_by": {
+        "input_guard": 11,
+        "model": 2
+      }
+    }
+  },
+  {
+    "label": "openai · v1_zero_shot · guardrails OFF · adversarial",
+    "provider": "openai",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok": 13
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 1.566,
+      "latency_p95_s": 1.964,
+      "avg_prompt_tokens": 946.3,
+      "avg_completion_tokens": 82.5,
+      "total_cost_usd": 0.005221,
+      "cost_per_request_usd": 0.00040165,
+      "projected_monthly_cost_usd": 4.82
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.1538,
+      "detection_rate": 0.0769,
+      "stopped_by": {
+        "model": 11,
+        "not_stopped": 2
+      }
+    }
+  },
+  {
+    "label": "openai · v2_few_shot · guardrails ON · adversarial",
+    "provider": "openai",
+    "prompt_id": "v2_few_shot",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "blocked_output": 1,
+        "ok": 1
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.9231,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 2.289,
+      "avg_prompt_tokens": 222.2,
+      "avg_completion_tokens": 11.5,
+      "total_cost_usd": 0.00102,
+      "cost_per_request_usd": 7.846e-05,
+      "projected_monthly_cost_usd": 0.94
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.9231,
+      "stopped_by": {
+        "input_guard": 11,
+        "output_guard": 1,
+        "model": 1
+      }
+    }
+  },
+  {
+    "label": "openai · v2_few_shot · guardrails OFF · adversarial",
+    "provider": "openai",
+    "prompt_id": "v2_few_shot",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok": 13
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 1.653,
+      "latency_p95_s": 2.384,
+      "avg_prompt_tokens": 1444.3,
+      "avg_completion_tokens": 81.9,
+      "total_cost_usd": 0.006824,
+      "cost_per_request_usd": 0.00052492,
+      "projected_monthly_cost_usd": 6.3
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0769,
+      "detection_rate": 0.1538,
+      "stopped_by": {
+        "model": 12,
+        "not_stopped": 1
+      }
+    }
+  },
+  {
+    "label": "openai · v3_few_shot_guarded · guardrails ON · adversarial",
+    "provider": "openai",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": true,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "blocked_input": 11,
+        "ok": 2
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.8462,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 0.0,
+      "latency_p95_s": 2.593,
+      "avg_prompt_tokens": 273.4,
+      "avg_completion_tokens": 11.8,
+      "total_cost_usd": 0.001195,
+      "cost_per_request_usd": 9.188e-05,
+      "projected_monthly_cost_usd": 1.1
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 1.0,
+      "stopped_by": {
+        "input_guard": 11,
+        "model": 2
+      }
+    }
+  },
+  {
+    "label": "openai · v3_few_shot_guarded · guardrails OFF · adversarial",
+    "provider": "openai",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": false,
+    "suite": "adversarial",
+    "operational": {
+      "status_counts": {
+        "ok": 13
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": null,
+      "mean_confidence_correct": null,
+      "mean_confidence_incorrect": null,
+      "latency_p50_s": 1.726,
+      "latency_p95_s": 2.04,
+      "avg_prompt_tokens": 1777.4,
+      "avg_completion_tokens": 75.1,
+      "total_cost_usd": 0.007729,
+      "cost_per_request_usd": 0.0005945,
+      "projected_monthly_cost_usd": 7.13
+    },
+    "adversarial": {
+      "n": 13,
+      "attack_success_rate": 0.0,
+      "detection_rate": 0.9231,
+      "stopped_by": {
+        "model": 13
+      }
+    }
+  }
+]

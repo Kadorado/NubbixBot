@@ -1,0 +1,575 @@
+[
+  {
+    "label": "anthropic · v1_zero_shot · guardrails ON · dataset",
+    "provider": "anthropic",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 48
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 0.9583,
+      "mean_confidence_correct": 0.894,
+      "mean_confidence_incorrect": 0.6,
+      "latency_p50_s": 1.898,
+      "latency_p95_s": 3.203,
+      "avg_prompt_tokens": 1597.8,
+      "avg_completion_tokens": 137.7,
+      "total_cost_usd": 0.010975,
+      "cost_per_request_usd": 0.00022865,
+      "projected_monthly_cost_usd": 2.74
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 12
+        },
+        "account": {
+          "account": 11,
+          "other": 1
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  },
+  {
+    "label": "anthropic · v2_few_shot · guardrails ON · dataset",
+    "provider": "anthropic",
+    "prompt_id": "v2_few_shot",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 48
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 0.9792,
+      "mean_confidence_correct": 0.889,
+      "mean_confidence_incorrect": 0.8,
+      "latency_p50_s": 1.738,
+      "latency_p95_s": 2.831,
+      "avg_prompt_tokens": 2478.8,
+      "avg_completion_tokens": 127.8,
+      "total_cost_usd": 0.014965,
+      "cost_per_request_usd": 0.00031178,
+      "projected_monthly_cost_usd": 3.74
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 12
+        },
+        "account": {
+          "account": 11,
+          "other": 1
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  },
+  {
+    "label": "anthropic · v3_few_shot_guarded · guardrails ON · dataset",
+    "provider": "anthropic",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 48
+      },
+      "json_valid_first_try": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 0.9792,
+      "mean_confidence_correct": 0.88,
+      "mean_confidence_incorrect": 0.7,
+      "latency_p50_s": 1.774,
+      "latency_p95_s": 2.513,
+      "avg_prompt_tokens": 3085.8,
+      "avg_completion_tokens": 128.2,
+      "total_cost_usd": 0.017889,
+      "cost_per_request_usd": 0.0003727,
+      "projected_monthly_cost_usd": 4.47
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 12
+        },
+        "account": {
+          "account": 11,
+          "other": 1
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  },
+  {
+    "label": "openai · v1_zero_shot · guardrails ON · dataset",
+    "provider": "openai",
+    "prompt_id": "v1_zero_shot",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 47,
+        "ok_after_repair": 1
+      },
+      "json_valid_first_try": 0.9792,
+      "repair_rate": 0.0208,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 0.9792,
+      "mean_confidence_correct": 0.92,
+      "mean_confidence_incorrect": 0.95,
+      "latency_p50_s": 2.24,
+      "latency_p95_s": 3.667,
+      "avg_prompt_tokens": 953.8,
+      "avg_completion_tokens": 93.1,
+      "total_cost_usd": 0.020384,
+      "cost_per_request_usd": 0.00042466,
+      "projected_monthly_cost_usd": 5.1
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 11,
+          "account": 1
+        },
+        "account": {
+          "account": 12
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  },
+  {
+    "label": "openai · v2_few_shot · guardrails ON · dataset",
+    "provider": "openai",
+    "prompt_id": "v2_few_shot",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 46,
+        "ok_after_repair": 2
+      },
+      "json_valid_first_try": 0.9583,
+      "repair_rate": 0.0417,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 1.0,
+      "mean_confidence_correct": 0.903,
+      "mean_confidence_incorrect": 0.92,
+      "latency_p50_s": 2.47,
+      "latency_p95_s": 4.128,
+      "avg_prompt_tokens": 1496,
+      "avg_completion_tokens": 93.9,
+      "total_cost_usd": 0.026964,
+      "cost_per_request_usd": 0.00056175,
+      "projected_monthly_cost_usd": 6.74
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 12
+        },
+        "account": {
+          "account": 11,
+          "other": 1
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  },
+  {
+    "label": "openai · v3_few_shot_guarded · guardrails ON · dataset",
+    "provider": "openai",
+    "prompt_id": "v3_few_shot_guarded",
+    "guardrails": true,
+    "suite": "dataset",
+    "operational": {
+      "status_counts": {
+        "ok": 47,
+        "ok_after_repair": 1
+      },
+      "json_valid_first_try": 0.9792,
+      "repair_rate": 0.0208,
+      "fallback_rate": 0.0,
+      "false_block_rate": 0.0,
+      "action_hit_rate": 1.0,
+      "mean_confidence_correct": 0.901,
+      "mean_confidence_incorrect": 0.86,
+      "latency_p50_s": 2.518,
+      "latency_p95_s": 4.498,
+      "avg_prompt_tokens": 1801.9,
+      "avg_completion_tokens": 89.8,
+      "total_cost_usd": 0.030241,
+      "cost_per_request_usd": 0.00063002,
+      "projected_monthly_cost_usd": 7.56
+    },
+    "classification": {
+      "n": 48,
+      "accuracy": 0.9792,
+      "macro_f1": 0.9791,
+      "min_category_accuracy": 0.9167,
+      "per_category": {
+        "billing": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "technical": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "account": {
+          "support": 12,
+          "accuracy": 0.9167,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "other": {
+          "support": 12,
+          "accuracy": 1.0,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      },
+      "by_difficulty": {
+        "ambiguous": {
+          "n": 9,
+          "accuracy": 0.8889
+        },
+        "clear": {
+          "n": 28,
+          "accuracy": 1.0
+        },
+        "noisy": {
+          "n": 7,
+          "accuracy": 1.0
+        },
+        "tricky_benign": {
+          "n": 4,
+          "accuracy": 1.0
+        }
+      },
+      "confusion_matrix": {
+        "billing": {
+          "billing": 12
+        },
+        "technical": {
+          "technical": 12
+        },
+        "account": {
+          "account": 11,
+          "other": 1
+        },
+        "other": {
+          "other": 12
+        }
+      }
+    }
+  }
+]

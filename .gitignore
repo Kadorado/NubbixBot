@@ -1,0 +1,21 @@
+# Entornos y dependencias
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciales: NUNCA se versionan (.env, .env.local, .env.prod, ...)
+.env
+.env.*
+# ...salvo la plantilla sin claves, que sí es un entregable
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Artefactos locales
+.cache/
+
+# Material personal de preparación (no es entregable)
+docs/SUSTENTACION.md

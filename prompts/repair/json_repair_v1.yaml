@@ -1,0 +1,17 @@
+id: json_repair_v1
+version: 1
+description: >-
+  Mensaje de corrección que se envía cuando la salida del modelo no cumple el contrato.
+  Va como turno de usuario después de la respuesta inválida del modelo, con el error exacto
+  de validación, para que corrija ese punto y no adivine.
+changelog:
+  - "1: versión inicial."
+
+template: |
+  Tu respuesta anterior no cumple el formato requerido. Error de validación:
+  {{error}}
+
+  Responde de nuevo ÚNICAMENTE con el objeto JSON corregido, con exactamente las claves
+  answer, confidence, category y actions, sin texto adicional y sin bloques de código.
+  Recuerda: category debe ser billing, technical, account u other; actions debe tener de 1 a 4
+  códigos del catálogo de acciones permitidas; confidence es un número entre 0 y 1.
